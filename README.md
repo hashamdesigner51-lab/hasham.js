@@ -1,0 +1,2 @@
+# hasham.js
+javascript practise
